@@ -57,6 +57,9 @@ const data=[ {
   ,  {
     "start": 19, "end": 19, "title": "Reunião da diretoria"
   }
+  ,  {
+    "start": 29, "end": 29, "title": "REUNIAO DE SUPERVISAO NA MVV"
+  }
   ]
 }
 ,  {
